@@ -39,7 +39,6 @@ function App() {
       user.name.toLowerCase().includes(lowerCaseSearch) ||
       user.username.toLowerCase().includes(lowerCaseSearch) ||
       user.email.toLowerCase().includes(lowerCaseSearch)
-      // user.address.toLowerCase().includes(lowerCaseSearch)
     );
   }, [userData, searchTerm]);
 
